@@ -1,0 +1,137 @@
+html {
+    font-size: 14px;
+}
+
+@media (min-width: 768px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+html {
+    position: relative;
+    min-height: 100%;
+}
+
+body {
+    margin-bottom: 60px;
+    background: linear-gradient(135deg, #ffb6c1, #ff69b4, #ff1493);
+    color: #4a004e;
+    font-family: 'Poppins', 'Segoe UI', sans-serif;
+}
+
+/* Card styles */
+.card {
+    background: #fff0f6;
+    border: 2px solid #ff69b4;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(255, 105, 180, 0.5);
+    color: #4a004e;
+}
+
+/* Headings */
+h2, h4, h5 {
+    color: #ff1493;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: bold;
+    text-shadow: 0 0 8px rgba(255, 192, 203, 0.9);
+}
+
+/* Labels */
+label.form-label {
+    color: #d63384;
+    font-weight: 600;
+}
+
+/* Input fields */
+input.form-control, select.form-select {
+    background-color: #fff;
+    border: 2px solid #ff69b4;
+    color: #4a004e;
+    border-radius: 10px;
+    transition: all 0.3s ease-in-out;
+}
+
+    input.form-control:focus, select.form-select:focus {
+        border-color: #ff1493;
+        box-shadow: 0 0 10px rgba(255, 105, 180, 0.7);
+        outline: none;
+    }
+
+/* Buttons */
+.btn-primary {
+    background-color: #ff69b4;
+    border: none;
+    color: #fff;
+    font-weight: bold;
+    border-radius: 12px;
+    padding: 0.6rem 1.5rem;
+    transition: all 0.3s ease-in-out;
+}
+
+    .btn-primary:hover {
+        background-color: #ff1493;
+        box-shadow: 0 0 15px rgba(255, 20, 147, 0.6);
+        transform: scale(1.05);
+    }
+
+.btn-secondary {
+    background-color: #fff0f6;
+    border: 2px solid #ff69b4;
+    color: #d63384;
+    font-weight: bold;
+    border-radius: 12px;
+}
+
+    .btn-secondary:hover {
+        background-color: #ff69b4;
+        color: #fff;
+    }
+
+/* Table styling (Index view) */
+.table {
+    background-color: #fff0f6;
+    color: #4a004e;
+    border: 2px solid #ff69b4;
+}
+
+    .table th {
+        background-color: #ff69b4;
+        color: #fff;
+    }
+
+    .table td {
+        border-top: 1px solid #ffb6c1;
+    }
+
+/* Approvers Section */
+.text-success {
+    color: #ff1493 !important;
+    font-size: 1.5rem;
+}
+
+/* Form container */
+.form-container {
+    background: #fff;
+    border: 2px solid #ff69b4;
+    border-radius: 15px;
+    padding: 2rem;
+    max-width: 900px;
+    margin: 2rem auto;
+    box-shadow: 0 0 20px rgba(255, 182, 193, 0.6);
+}
+
+.form-title {
+    color: #ff1493;
+    margin-bottom: 1.5rem;
+    text-shadow: 0 0 10px #ff69b4;
+}
+
+.section-title {
+    color: #d63384;
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid #ff69b4;
+    padding-bottom: 5px;
+}
